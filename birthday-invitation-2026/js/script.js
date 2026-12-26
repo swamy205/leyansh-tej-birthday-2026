@@ -4,15 +4,15 @@ const when = new Date(CONFIG.date);
 const fmt = o => new Intl.DateTimeFormat("en-GB", { timeZone: CONFIG.timeZone, ...o }).format(when);
 const isUrl = u => u.startsWith("https://");
 
-document.title = `${CONFIG.name} | Birthday Invitation`;
+document.title = `${CONFIG.fullName} | Birthday Invitation`;
 $$("[data-c]").forEach(n => n.textContent = CONFIG[n.dataset.c]);
 CONFIG.message.forEach(t => $("#message").append(el("p", t)));
 
 $$(".cake").forEach(c => c.innerHTML = '<i class="tier t1"></i><i class="tier t2"></i><i class="tier t3"></i>' +
   [85, 117, 149].map(l => `<i class="candle" style="left:${l}px"></i>`).join(""));
 
-const [mainSrc, , mainPos] = CONFIG.mainPhoto;
-Object.assign($("#portrait"), { src: mainSrc, alt: CONFIG.name });
+const [mainSrc, , cardPos, mainPos = cardPos] = CONFIG.mainPhoto;
+Object.assign($("#portrait"), { src: mainSrc, alt: CONFIG.fullName + " dressed as little Krishna" });
 $("#portrait").style.objectPosition = mainPos;
 
 [CONFIG.mainPhoto, ...CONFIG.photos].forEach(([src, caption, position]) => {

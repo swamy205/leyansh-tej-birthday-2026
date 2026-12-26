@@ -54,12 +54,17 @@ iframe{width:100%;height:100%;border:0}
 .reveal.show{opacity:1;translate:0}
 h1,h2{letter-spacing:.01em}
 .script{font:clamp(1.6rem,5vw,2.1rem)/1.4 "Great Vibes",cursive;color:var(--champ)}
-.portrait{width:min(72vw,270px);overflow:hidden;aspect-ratio:4/5;flex:none;padding:6px;border-radius:9rem 9rem 1.5rem 1.5rem;background:linear-gradient(135deg,#fff3cf,#b98a35,#fff3cf,#b98a35);box-shadow:0 0 45px #e8c37266,0 20px 40px #0008;transition:transform .2s;animation:rise 1.2s .15s backwards}
+.portrait{width:min(82vw,340px);overflow:hidden;aspect-ratio:.59;flex:none;padding:6px;border-radius:9rem 9rem 1.5rem 1.5rem;background:linear-gradient(135deg,#fff3cf,#b98a35,#fff3cf,#b98a35);box-shadow:0 0 45px #e8c37266,0 20px 40px #0008;transition:transform .2s;animation:rise 1.2s .15s backwards}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 #wishmsg:empty{position:absolute}
 footer{padding-bottom:5.5rem}
 @media(max-width:900px){#gallery{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){header,section,footer{padding:2rem 1rem;gap:1rem}footer{padding-bottom:5.5rem}#gallery{gap:.75rem}#details{gap:.75rem}figcaption{font-size:1.1rem;line-height:1.3;padding:1rem .4rem .4rem}.card{padding:1.4rem 1.1rem}}
+.blessings{gap:.7rem;padding-block:2rem}
+.family{font:600 clamp(1.45rem,5vw,2.2rem)/1.4 "Playfair Display",serif;color:var(--gold);text-wrap:balance}
+.divider{display:flex;align-items:center;gap:.8rem;font-size:1.5rem}
+.divider::before,.divider::after{content:"";width:4.5rem;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.divider::after{scale:-1}
 @keyframes shine{to{background-position:250%}}
 @keyframes rise{from{opacity:0;transform:translateY(30px)}}
 @keyframes spin{to{--a:360deg}}

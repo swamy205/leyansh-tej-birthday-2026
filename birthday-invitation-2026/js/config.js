@@ -1,6 +1,9 @@
 // EDIT EVERYTHING HERE. Keep the quotes and commas.
 const CONFIG = {
-  name: "Leyansh Tej",
+  name: "B. Leyansh Tej",
+  fullName: "Battula Leyansh Tej",
+  parents: "Battula Venkat & Lathasree",
+  grandparents: "Battula Govinda Raju & Paravathi",
   // Year-month-day T hour:minute. +05:30 is India time.
   date: "2026-12-30T11:00:00+05:30",
   timeText: "11:00 AM onwards",
@@ -15,10 +18,10 @@ const CONFIG = {
     "Come, celebrate, smile, and create beautiful memories with us!"
   ],
   // Main portrait and gallery: [file, caption, crop position]. 0% keeps the top, 100% the bottom.
-  mainPhoto: ["assets/images/leyansh-cover.jpg", "Our little king", "50% 38%"],
+  mainPhoto: ["assets/images/leyansh-krishna.jpg", "Little Krishna", "50% 60%", "50% 86%"],
   photos: [
     ["assets/images/leyansh-tej.jpg", "Our birthday star", "50% 14%"],
-    ["assets/images/leyansh-krishna.jpg", "Little Krishna", "50% 60%"],
+    ["assets/images/leyansh-cover.jpg", "Our little king", "50% 38%"],
     ["assets/images/leyansh-christmas.jpg", "Little Santa", "50% 40%"],
     ["assets/images/leyansh-apple.jpg", "Curious eyes", "50% 47%"],
     ["assets/images/leyansh-standing.jpg", "Standing tall", "50% 21%"],

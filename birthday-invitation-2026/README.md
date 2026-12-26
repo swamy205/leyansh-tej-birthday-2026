@@ -1,5 +1,5 @@
 # Birthday Invitation 2026
-**Edit:** all details are in `js/config.js`. **Change the main photo:** overwrite `assets/images/leyansh-tej.jpg` with a new JPG of the same name (adjust the crop in `mainPhoto` if needed). Gallery photos work the same way. Replace `assets/audio/birthday-music.mp3` with your song (one you may share).
+**Edit:** all details are in `js/config.js`. **Change the main photo:** overwrite `assets/images/leyansh-krishna.jpg` with a new JPG of the same name (adjust the crop in `mainPhoto` if needed). Gallery photos work the same way. Replace `assets/audio/birthday-music.mp3` with your song (one you may share).
 
 **Preview:** double-click `index.html`.
 
