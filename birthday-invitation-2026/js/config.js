@@ -15,8 +15,12 @@ const CONFIG = {
     "Come, celebrate, smile, and create beautiful memories with us!"
   ],
   // Main portrait and gallery: [file, caption, crop position]. 0% keeps the top, 100% the bottom.
-  mainPhoto: ["assets/images/leyansh-tej.jpg", "Our birthday star", "50% 14%"],
+  mainPhoto: ["assets/images/leyansh-cover.jpg", "Our little king", "50% 38%"],
   photos: [
+    ["assets/images/leyansh-tej.jpg", "Our birthday star", "50% 14%"],
+    ["assets/images/leyansh-krishna.jpg", "Little Krishna", "50% 60%"],
+    ["assets/images/leyansh-christmas.jpg", "Little Santa", "50% 40%"],
+    ["assets/images/leyansh-apple.jpg", "Curious eyes", "50% 47%"],
     ["assets/images/leyansh-standing.jpg", "Standing tall", "50% 21%"],
     ["assets/images/leyansh-ceremony.jpg", "Blessed moments", "50% 50%"],
     ["assets/images/leyansh-car-ride.jpg", "Little driver", "50% 25%"]
