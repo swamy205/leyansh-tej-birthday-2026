@@ -8,10 +8,10 @@ const CONFIG = {
   date: "2026-12-30T11:00:00+05:30",
   timeText: "11:00 AM onwards",
   timeZone: "Asia/Kolkata",
-  venue: "HOTEL ADITHYA, ELURU",
-  address: "Chunduri Vari Choultry Street, Powerpet, Eluru, Andhra Pradesh – 534002, India.",
-  mapEmbed: "https://maps.google.com/maps?q=Hotel+Adithya,+Chunduri+Vari+Choultry+Street,+Powerpet,+Eluru+534002&output=embed",        // Maps > Share > Embed a map > only the src="..." link
-  mapLink: "https://www.google.com/maps/dir//Chunduri+Vari+Choultry+St,+Powerpet,+Eluru,+Andhra+Pradesh+534002/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3a36156ef8d1c6df:0x90d90016835306f5?entry=s&ved=1t:269504&ictx=111",    // Maps > Share > Copy link
+  venue: "HOTEL ADITHYA CENTRAL, ELURU",
+  address: "D.No. 4-15-5, LIC Road, beside Balaji Theatre, Main Bazar, Agraharam, Eluru, Andhra Pradesh – 534001, India.",
+  mapEmbed: "https://maps.google.com/maps?q=Hotel+Adithya+Central%2C+LIC+Road%2C+Agraharam%2C+Eluru+534001&output=embed",        // Maps > Share > Embed a map > only the src="..." link
+  mapLink: "https://www.google.com/maps/dir/?api=1&destination=Hotel+Adithya+Central%2C+LIC+Road%2C+Agraharam%2C+Eluru+534001&destination_place_id=ChIJd6Lb-88UNjoRR86gmVVdJF4",    // Maps > Share > Copy link
   message: [
     "With immense happiness and love, we invite you to join us in celebrating a very special birthday occasion.",
     "Your presence will make this celebration even more memorable.",
