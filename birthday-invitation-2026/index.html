@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leyansh Tej | Birthday Invitation</title>
+<meta name="description" content="Celebrate Leyansh Tej’s birthday on 30/12/2026, 11:00 AM onwards, at HOTEL ADITHYA, ELURU.">
+<meta property="og:title" content="You are cordially invited to Leyansh Tej’s birthday celebration">
+<meta property="og:description" content="30/12/2026, 11:00 AM onwards, HOTEL ADITHYA, ELURU">
+<link rel="icon" href="assets/icons/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="balloons" aria-hidden="true"></div>
+<button id="music" aria-label="Play music" aria-pressed="false"><i class="fa-solid fa-music"></i></button>
+<main>
+<header class="hero">
+  <h1>YOU ARE CORDIALLY INVITED!</h1>
+  <p class="script">Let's Celebrate a Special Birthday Together</p>
+  <div class="portrait"><img id="portrait" alt="" width="719" height="1600" fetchpriority="high"></div>
+  <p class="name" data-c="name"></p>
+  <div class="cake small"></div>
+  <div class="count"></div>
+  <nav><a class="btn" href="#invite">Explore Invitation</a><a class="btn ghost" href="#location">View Location</a></nav>
+</header>
+<section id="wish">
+  <h2>A cake full of wishes</h2>
+  <div class="cake" id="bigcake"></div>
+  <button class="btn" id="wishbtn">Make a Birthday Wish ✨</button>
+  <p id="wishmsg" role="status"></p>
+</section>
+<section id="invite">
+  <article class="card reveal"><h2>Your invitation</h2><div id="message"></div><p class="name" data-c="name"></p></article>
+</section>
+<section>
+  <h2>Moments we treasure</h2>
+  <div id="gallery"></div>
+</section>
+<section>
+  <h2>Celebration details</h2>
+  <dl id="details"></dl>
+  <div class="count"></div>
+</section>
+<section id="location">
+  <h2>Where to find us</h2>
+  <p data-c="venue"></p><p data-c="address"></p>
+  <div id="map" class="card"></div>
+  <a class="btn" id="directions" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i> Get Directions</a>
+</section>
+<footer>
+  <h2>HAPPINESS IS THE GREATEST GIFT!</h2>
+  <p>Thank you for being part of our special celebration.</p>
+  <p>Looking forward to celebrating with you!</p>
+  <div class="cake"></div>
+</footer>
+</main>
+<dialog id="zoom"><img alt=""></dialog>
+<audio id="audio" loop preload="none"></audio>
+<script src="js/config.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
